@@ -1,3 +1,5 @@
+
+
 # OpenVX
 Open Source interface to the Yamaha VMAX 225 Outboard engine
 
@@ -27,11 +29,10 @@ XOR
 * 31–44 - Microcomputer processing information
 * 31 - No tachometer pulse being output
 * 32 - Shift cutoff control (during ignition cutoff operation)
-* 33 - Ignition timing is being slightly cor- rected (when starting a cold engine)
+* 33 - Ignition timing is being slightly corrected (when starting a cold engine)
 * 35 - Fuel injection period is being slightly corrected (when knocking control)
 * 36 - Ignition timing is being slightly corrected (when knocking control)
 * 41 - Overrevolution control (during ignition cutoff operation)
 * 42 - Overheat control/oil empty control
 * 43 - Buzzer sounding
 * 44 - Engine stop switch control operating
-
